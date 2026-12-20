@@ -1,0 +1,9 @@
+column,type,description,allowed_values_or_notes
+order_id,string,Unique synthetic order identifier,ORD-000001 style; 50 duplicates deliberately injected in raw data
+order_date,date,Order date,2025-01-01 to 2026-11-30
+channel,string,Sales channel,Online / In-store / Partner
+region,string,UK region,North / South / Midlands / Scotland / Wales; 80 missing in raw data labelled Unknown after cleaning
+product_category,string,Product grouping,Core / Premium / Add-on (synthetic categories)
+quantity,integer,Units ordered,1-5
+unit_price,decimal,Price per unit in GBP,Positive; 60 negative values deliberately injected in raw data and quarantined
+status,string,Order status,Completed / Cancelled / Refunded
