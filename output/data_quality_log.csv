@@ -1,0 +1,5 @@
+check,rows_affected,action
+duplicate order_id rows,50,"dropped, kept first"
+negative unit_price,60,quarantined from revenue KPIs
+missing region,80,labelled Unknown
+unparseable order_date,0,excluded

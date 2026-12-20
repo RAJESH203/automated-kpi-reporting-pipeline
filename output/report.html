@@ -1,0 +1,306 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<title>Automated KPI Report — Synthetic Data</title>
+<style>body{font-family:Arial,sans-serif;margin:40px;color:#1a1a2e}
+h1{color:#0f4c81}table{border-collapse:collapse;margin:16px 0}
+td,th{border:1px solid #ccc;padding:6px 12px;text-align:right}
+th{background:#0f4c81;color:#fff}.card{display:inline-block;background:#eef4fa;
+padding:16px 24px;margin:8px;border-radius:8px}.card b{font-size:24px;color:#0f4c81}</style></head>
+<body><h1>Automated KPI &amp; Data Quality Report</h1>
+<p>Synthetic data pipeline by Rajesh Reddy — Python/pandas validation, KPI layer, anomaly flags.</p>
+<div class="card">Completed orders<br><b>17,951</b></div>
+<div class="card">Revenue<br><b>£3,895,851</b></div>
+<div class="card">Avg order value<br><b>£217.03</b></div>
+<div class="card">DQ issues caught<br><b>190</b></div>
+<h2>Monthly KPIs</h2><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>month</th>
+      <th>orders</th>
+      <th>revenue</th>
+      <th>avg_order_value</th>
+      <th>cancellation_rate_pct</th>
+      <th>revenue_mom_pct</th>
+      <th>anomaly_flag</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>2025-01-01</td>
+      <td>833</td>
+      <td>190659.95</td>
+      <td>228.88</td>
+      <td>6.57</td>
+      <td>NaN</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2025-02-01</td>
+      <td>699</td>
+      <td>145258.76</td>
+      <td>207.81</td>
+      <td>4.81</td>
+      <td>-23.81</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2025-03-01</td>
+      <td>803</td>
+      <td>174518.44</td>
+      <td>217.33</td>
+      <td>5.39</td>
+      <td>20.14</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2025-04-01</td>
+      <td>791</td>
+      <td>175543.33</td>
+      <td>221.93</td>
+      <td>5.70</td>
+      <td>0.59</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2025-05-01</td>
+      <td>788</td>
+      <td>167789.89</td>
+      <td>212.93</td>
+      <td>7.42</td>
+      <td>-4.42</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2025-06-01</td>
+      <td>782</td>
+      <td>165855.64</td>
+      <td>212.09</td>
+      <td>5.56</td>
+      <td>-1.15</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2025-07-01</td>
+      <td>799</td>
+      <td>175023.18</td>
+      <td>219.05</td>
+      <td>6.08</td>
+      <td>5.53</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2025-08-01</td>
+      <td>813</td>
+      <td>172657.81</td>
+      <td>212.37</td>
+      <td>6.41</td>
+      <td>-1.35</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2025-09-01</td>
+      <td>738</td>
+      <td>160038.65</td>
+      <td>216.85</td>
+      <td>6.55</td>
+      <td>-7.31</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2025-10-01</td>
+      <td>823</td>
+      <td>181655.08</td>
+      <td>220.72</td>
+      <td>5.71</td>
+      <td>13.51</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2025-11-01</td>
+      <td>827</td>
+      <td>185148.98</td>
+      <td>223.88</td>
+      <td>4.68</td>
+      <td>1.92</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2025-12-01</td>
+      <td>782</td>
+      <td>173451.62</td>
+      <td>221.81</td>
+      <td>4.57</td>
+      <td>-6.32</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2026-01-01</td>
+      <td>810</td>
+      <td>172472.31</td>
+      <td>212.93</td>
+      <td>5.99</td>
+      <td>-0.56</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2026-02-01</td>
+      <td>727</td>
+      <td>149805.21</td>
+      <td>206.06</td>
+      <td>5.21</td>
+      <td>-13.14</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2026-03-01</td>
+      <td>764</td>
+      <td>166134.41</td>
+      <td>217.45</td>
+      <td>7.11</td>
+      <td>10.90</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2026-04-01</td>
+      <td>766</td>
+      <td>166639.27</td>
+      <td>217.54</td>
+      <td>5.87</td>
+      <td>0.30</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2026-05-01</td>
+      <td>787</td>
+      <td>176247.19</td>
+      <td>223.95</td>
+      <td>6.57</td>
+      <td>5.77</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2026-06-01</td>
+      <td>802</td>
+      <td>175021.44</td>
+      <td>218.23</td>
+      <td>5.22</td>
+      <td>-0.70</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2026-07-01</td>
+      <td>760</td>
+      <td>162076.37</td>
+      <td>213.26</td>
+      <td>7.36</td>
+      <td>-7.40</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2026-08-01</td>
+      <td>786</td>
+      <td>171949.20</td>
+      <td>218.76</td>
+      <td>5.66</td>
+      <td>6.09</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2026-09-01</td>
+      <td>696</td>
+      <td>154005.57</td>
+      <td>221.27</td>
+      <td>6.60</td>
+      <td>-10.44</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2026-10-01</td>
+      <td>786</td>
+      <td>169169.59</td>
+      <td>215.23</td>
+      <td>6.08</td>
+      <td>9.85</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2026-11-01</td>
+      <td>789</td>
+      <td>164729.12</td>
+      <td>208.78</td>
+      <td>6.38</td>
+      <td>-2.62</td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+<h2>Channel performance</h2><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>revenue</th>
+      <th>orders</th>
+      <th>avg_order_value</th>
+    </tr>
+    <tr>
+      <th>channel</th>
+      <th></th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>In-store</th>
+      <td>1206096.45</td>
+      <td>5487</td>
+      <td>219.81</td>
+    </tr>
+    <tr>
+      <th>Online</th>
+      <td>2108364.63</td>
+      <td>9806</td>
+      <td>215.01</td>
+    </tr>
+    <tr>
+      <th>Partner</th>
+      <td>581389.93</td>
+      <td>2658</td>
+      <td>218.73</td>
+    </tr>
+  </tbody>
+</table>
+<h2>Data quality log</h2><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>check</th>
+      <th>rows_affected</th>
+      <th>action</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>duplicate order_id rows</td>
+      <td>50</td>
+      <td>dropped, kept first</td>
+    </tr>
+    <tr>
+      <td>negative unit_price</td>
+      <td>60</td>
+      <td>quarantined from revenue KPIs</td>
+    </tr>
+    <tr>
+      <td>missing region</td>
+      <td>80</td>
+      <td>labelled Unknown</td>
+    </tr>
+    <tr>
+      <td>unparseable order_date</td>
+      <td>0</td>
+      <td>excluded</td>
+    </tr>
+  </tbody>
+</table>
+<p>Method: raw extract → validation (duplicates, negative prices, missing regions, bad dates)
+→ clean layer → monthly KPI aggregation with cancellation rate, month-on-month change and
+rolling anomaly flags. Equivalent SQL in sql/kpi_queries.sql; CSV outputs are Power BI-ready.</p>
+</body></html>
