@@ -1,17 +1,17 @@
 # Data Provenance
 
 ## Source
-This project uses **synthetic data generated in code** — it is not real customer, employer or commercial data. No real organisation's data was used.
+This project uses **synthetic data generated in code** - it is not real customer, employer or commercial data. No real organisation's data was used.
 
 ## How the data was generated
 - Generator: `pipeline.py`, section 1 ("Generate synthetic transactions").
-- Random seed: `numpy.random.default_rng(42)` — fixed seed, so anyone re-running the script generates the identical dataset.
-- Base size: 20,000 synthetic transactions (Jan 2025–Nov 2026), channels Online/In-store/Partner, UK regions, product categories, quantity, unit price, status.
+- Random seed: `numpy.random.default_rng(42)` - fixed seed, so anyone re-running the script generates the identical dataset.
+- Base size: 20,000 synthetic transactions (Jan 2025-Nov 2026), channels Online/In-store/Partner, UK regions, product categories, quantity, unit price, status.
 - Deliberate data-quality faults injected so the validation layer can be tested:
   - 60 rows with negative unit prices
   - 50 duplicated rows appended
   - 80 rows with missing region
-- Raw file: `data/transactions_raw.csv` — 20,050 rows.
+- Raw file: `data/transactions_raw.csv` - 20,050 rows.
 
 ## Verification (checksums)
 SHA-256 of the committed files:

@@ -1,6 +1,6 @@
 """
 Automated KPI reporting & data quality pipeline.
-Synthetic data only — no employer or customer data.
+Synthetic data only - no employer or customer data.
 
 Run: python3 pipeline.py
 Outputs (output/): kpi_monthly.csv, data_quality_log.csv, report.html
@@ -75,14 +75,14 @@ channel.columns = ["revenue", "orders", "avg_order_value"]
 # ---------- 4. HTML report (Power BI-ready CSVs sit alongside) ----------
 total_rev = completed["revenue"].sum()
 html = f"""<!DOCTYPE html><html><head><meta charset="utf-8">
-<title>Automated KPI Report — Synthetic Data</title>
+<title>Automated KPI Report - Synthetic Data</title>
 <style>body{{font-family:Arial,sans-serif;margin:40px;color:#1a1a2e}}
 h1{{color:#0f4c81}}table{{border-collapse:collapse;margin:16px 0}}
 td,th{{border:1px solid #ccc;padding:6px 12px;text-align:right}}
 th{{background:#0f4c81;color:#fff}}.card{{display:inline-block;background:#eef4fa;
 padding:16px 24px;margin:8px;border-radius:8px}}.card b{{font-size:24px;color:#0f4c81}}</style></head>
 <body><h1>Automated KPI &amp; Data Quality Report</h1>
-<p>Synthetic data pipeline by Rajesh Reddy — Python/pandas validation, KPI layer, anomaly flags.</p>
+<p>Synthetic data pipeline by Rajesh Reddy - Python/pandas validation, KPI layer, anomaly flags.</p>
 <div class="card">Completed orders<br><b>{len(completed):,}</b></div>
 <div class="card">Revenue<br><b>£{total_rev:,.0f}</b></div>
 <div class="card">Avg order value<br><b>£{completed['revenue'].mean():,.2f}</b></div>
